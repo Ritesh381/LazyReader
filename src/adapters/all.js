@@ -21,9 +21,6 @@ import "./sarvam.js";
 import "./deepgram.js";
 import "./reverie.js";
 import "./smallest.js";
-import "./koreai.js";
-import "./coqui.js";
-import "./assemblyai.js";
 
 export {
   getAdapter,

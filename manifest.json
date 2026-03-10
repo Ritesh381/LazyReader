@@ -9,7 +9,18 @@
     "https://api.sarvam.ai/*",
     "https://api.elevenlabs.io/*",
     "https://api.deepgram.com/*",
-    "https://api.play.ht/*"
+    "https://api.play.ht/*",
+    "https://global.api.murf.ai/*",
+    "https://api.genny.lovo.ai/*",
+    "https://app.resemble.ai/*",
+    "https://f.cluster.resemble.ai/*",
+    "https://api.wellsaidlabs.com/*",
+    "https://api.sws.speechify.com/*",
+    "https://api.narakeet.com/*",
+    "https://api.cartesia.ai/*",
+    "https://api.yourvoic.com/*",
+    "https://waves-api.smallest.ai/*",
+    "https://revapi.reverieinc.com/*"
   ],
   "action": {
     "default_popup": "popup.html"
